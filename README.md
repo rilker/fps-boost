@@ -1,0 +1,57 @@
+<p align="center">
+  <img src="assets/logo-fps.png" width="110" alt="FPS Boost" />
+</p>
+
+<h1 align="center">FPS Boost</h1>
+
+<p align="center">
+  <b>Feche os programas que pesam e turbine o PC para jogar mais liso.</b><br/>
+  Otimizador de jogos · Modo Jogo com 1 clique
+</p>
+
+<p align="center">
+  <a href="https://github.com/rilker/fps-boost/releases/latest/download/FPSBoost.exe">
+    <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-7c3aed?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o FPS Boost" />
+  </a>
+  <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
+  <img src="https://img.shields.io/github/v/release/rilker/fps-boost?style=for-the-badge&label=vers%C3%A3o&color=3b82f6" alt="Versão" />
+</p>
+
+---
+
+## 🎮 O que ele faz
+
+- **Mostra os programas pesados** abertos em segundo plano (Chrome, Discord, OneDrive...) com quanto cada um consome de memória.
+- Você **escolhe** o que fechar — os mais pesados já vêm marcados.
+- **Modo Jogo com 1 clique:** fecha os programas marcados, liga o alto desempenho do Windows e mostra quanta memória liberou.
+- **Desligar Modo Jogo** devolve tudo ao normal.
+- **Não mexe** no seu jogo nem no launcher (Steam, Epic).
+
+**Ajuda mais em:** PC com pouca memória RAM, notebooks e PCs com muita coisa aberta. É tudo em português, simples e seguro.
+
+---
+
+## 📥 Como instalar
+
+1. **[Clique aqui para baixar](https://github.com/rilker/fps-boost/releases/latest/download/FPSBoost.exe)** o `FPSBoost.exe`. É um arquivo só.
+2. Dê dois cliques e aceite o pedido de administrador (ele precisa para fechar os programas).
+3. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações → Executar assim mesmo**.
+
+**Requisitos:** Windows 10 ou 11, 64 bits.
+
+---
+
+## 💳 Planos
+
+| Plano | Preço |
+|---|---|
+| **Teste** (tudo liberado) | 7 dias grátis |
+| **Vitalícia** | R$ 39,90 |
+
+Para comprar, abra o FPS Boost → aba **Ativar** → botão **Comprar pelo WhatsApp**.
+
+---
+
+<p align="center">
+  Criado por <a href="https://github.com/rilker"><b>Rylker Andrade</b></a> · © 2026
+</p>
