@@ -13,6 +13,9 @@
   <a href="https://github.com/rilker/fps-boost/releases/latest/download/FPSBoost.exe">
     <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-7c3aed?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o FPS Boost" />
   </a>
+  <a href="Tutorial-FPSBoost.pdf">
+    <img src="https://img.shields.io/badge/Como%20usar-Tutorial%20em%20PDF-ef4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Tutorial em PDF" />
+  </a>
   <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
   <img src="https://img.shields.io/github/v/release/rilker/fps-boost?style=for-the-badge&label=vers%C3%A3o&color=3b82f6" alt="Versão" />
 </p>
@@ -30,6 +33,10 @@
 **Ajuda mais em:** PC com pouca memória RAM, notebooks e PCs com muita coisa aberta. É tudo em português, simples e seguro.
 
 ---
+
+## 📖 Como usar
+
+Veja o **[tutorial em PDF](Tutorial-FPSBoost.pdf)** com o passo a passo e imagens de cada tela do FPS Boost: o que cada botão faz, como comprar e ativar e as dúvidas mais comuns.
 
 ## 📥 Como instalar
 
