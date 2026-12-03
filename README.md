@@ -11,24 +11,31 @@
 
 <p align="center">
   <a href="https://github.com/rilker/fps-boost/releases/latest/download/FPSBoost.exe">
-    <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-7c3aed?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o FPS Boost" />
+    <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-7c3aed?style=for-the-badge" alt="Baixar o FPS Boost" />
   </a>
   <a href="Tutorial-FPSBoost.pdf">
-    <img src="https://img.shields.io/badge/Como%20usar-Tutorial%20em%20PDF-ef4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Tutorial em PDF" />
+    <img src="https://img.shields.io/badge/Como%20usar-Tutorial%20em%20PDF-ef4444?style=for-the-badge" alt="Tutorial em PDF" />
   </a>
   <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
   <img src="https://img.shields.io/github/v/release/rilker/fps-boost?style=for-the-badge&label=vers%C3%A3o&color=3b82f6" alt="Versão" />
+  <img src="https://img.shields.io/github/downloads/rilker/fps-boost/total?style=for-the-badge&label=downloads&color=f59e0b" alt="Downloads" />
+</p>
+
+<p align="center">
+  <img src="assets/tela-modo-jogo.png" width="820" alt="Modo Jogo do FPS Boost" />
 </p>
 
 ---
 
-## 🎮 O que ele faz
+## ✨ O que ele faz
 
-- **Mostra os programas pesados** abertos em segundo plano (Chrome, Discord, OneDrive...) com quanto cada um consome de memória.
-- Você **escolhe** o que fechar — os mais pesados já vêm marcados.
-- **Modo Jogo com 1 clique:** fecha os programas marcados, liga o alto desempenho do Windows e mostra quanta memória liberou.
-- **Desligar Modo Jogo** devolve tudo ao normal.
-- **Não mexe** no seu jogo nem no launcher (Steam, Epic).
+| | Recurso | Para que serve |
+|---|---|---|
+| 🔍 | **Mostra o que pesa** | Lista os programas abertos em segundo plano (Chrome, Discord, OneDrive...) com quanto cada um consome de memória. |
+| ✅ | **Você escolhe** | Os mais pesados já vêm marcados; desmarque o que quer manter aberto. |
+| 🎮 | **Modo Jogo com 1 clique** | Fecha os programas marcados, liga o alto desempenho do Windows e mostra quanta memória liberou. |
+| ↩️ | **Desligar Modo Jogo** | Volta o plano de energia ao normal quando você termina de jogar. |
+| 🛡️ | **Seguro** | Não mexe no seu jogo nem no launcher (Steam, Epic). |
 
 **Ajuda mais em:** PC com pouca memória RAM, notebooks e PCs com muita coisa aberta. É tudo em português, simples e seguro.
 
