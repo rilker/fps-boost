@@ -57,16 +57,6 @@
 
 Veja o **[tutorial em PDF](Tutorial-FPSBoost.pdf)** com o passo a passo e imagens de cada tela do FPS Boost: o que cada botão faz, como comprar e ativar e as dúvidas mais comuns.
 
-## 📥 Como instalar
-
-1. **[Clique aqui para baixar](https://github.com/rilker/fps-boost/releases/latest/download/FPSBoost.exe)** o `FPSBoost.exe`. É um arquivo só.
-2. Dê dois cliques e aceite o pedido de administrador (ele precisa para fechar os programas).
-3. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações → Executar assim mesmo**.
-
-**Requisitos:** Windows 10 ou 11, 64 bits.
-
----
-
 ## 💳 Planos
 
 | Plano | Preço |
