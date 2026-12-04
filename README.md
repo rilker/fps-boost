@@ -34,6 +34,7 @@
 1. Dê dois cliques no arquivo baixado.
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
 3. Clique em **Instalar** e depois em **Concluir**.
+4. Ao abrir o programa, o Windows pede **permissão de administrador**: clique em **Sim**. Ele precisa disso para funcionar.
 
 <sub>Para conferir o arquivo (SHA-256): `53ffbbc75c3d79be743c78026b67c911510f0e47610c7daa4e13d0553d195004`</sub>
 
