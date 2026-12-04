@@ -29,14 +29,15 @@
 
 ## 📥 Como instalar
 
-**[Baixar o instalador do FPS Boost](https://github.com/rilker/fps-boost/releases/latest/download/FPSBoost-Instalador-1.0.0.exe)** (Windows 10 e 11, 7 dias grátis)
+**[Baixar o instalador do FPS Boost](https://github.com/rilker/fps-boost/releases/latest/download/FPSBoost-Instalador.exe)** (Windows 10 e 11, 7 dias grátis)
 
 1. Dê dois cliques no arquivo baixado.
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
 3. Clique em **Instalar** e depois em **Concluir**.
-4. Ao abrir o programa, o Windows pede **permissão de administrador**: clique em **Sim**. Ele precisa disso para funcionar.
 
-<sub>Para conferir o arquivo (SHA-256): `53ffbbc75c3d79be743c78026b67c911510f0e47610c7daa4e13d0553d195004`</sub>
+🔄 **Atualização automática:** instalando pelo instalador, as próximas versões chegam sozinhas. O programa só instala uma atualização assinada pelo autor.
+
+<sub>Para conferir o arquivo (SHA-256): `ad1f756c1e362ea41ef46a7eacc6820aaeb5bb7c670d958fdf0a80c8d1f515b3`</sub>
 
 ---
 
