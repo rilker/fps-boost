@@ -29,20 +29,17 @@
 
 ## 📥 Como instalar
 
-<p>
-  <a href="https://github.com/rilker/fps-boost/releases/latest/download/FPSBoost-Instalador.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Baixar%20o%20instalador-Windows%2010%20e%2011-0b5fd3?style=for-the-badge" alt="Baixar o instalador" /></a>
-  <a href="https://github.com/rilker/fps-boost/releases"><img src="https://img.shields.io/github/downloads/rilker/fps-boost/total?style=flat&label=Downloads&color=4c8eda&cacheSeconds=300" alt="Downloads" /></a>
-</p>
-
 **[Baixar o instalador do FPS Boost](https://github.com/rilker/fps-boost/releases/latest/download/FPSBoost-Instalador.exe)** (Windows 10 e 11, 7 dias grátis)
 
 1. Dê dois cliques no arquivo baixado.
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
-3. Clique em **Instalar** e depois em **Concluir**.
+3. Clique em **Instalar** e depois em **Concluir**. O Windows pede a permissão de administrador: clique em **Sim**.
+
+🌐 **O teste grátis precisa de internet** ao abrir o programa. Quem já comprou usa normalmente sem internet.
 
 🔄 **Atualização automática:** instalando pelo instalador, as próximas versões chegam sozinhas. O programa só instala uma atualização assinada pelo autor.
 
-<sub>Para conferir o arquivo (SHA-256): `b76dcc08b88f0cf254181d8aa70bdd0b4dd19c3127944f09b3785b8f0d1cef91`</sub>
+<sub>Para conferir o arquivo (SHA-256): `cf6c54f77fc8ea58c9b8f4b1b1d129fb88f30b2d3361c72f9af7c40ecf31ae33`</sub>
 
 ---
 
